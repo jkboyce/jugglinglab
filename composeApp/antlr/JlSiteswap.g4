@@ -22,7 +22,7 @@ WILDCARD: '?' ;
 
 SWITCHREVERSE: '*';
 
-groupedpattern : '(' pattern '^' SPC* number SPC* ')' ;
+groupedpattern : '(' pattern ('^' SPC* number SPC*)? ')' ;
 
 solosequence :
     ( solomultithrow SPC*
