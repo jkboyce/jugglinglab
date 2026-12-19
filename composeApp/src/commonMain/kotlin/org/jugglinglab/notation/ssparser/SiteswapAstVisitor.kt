@@ -72,12 +72,11 @@ class SiteswapAstVisitor : JlSiteswapBaseVisitor<SiteswapTreeItem>() {
     override fun visitGroupedpattern(ctx: GroupedpatternContext): SiteswapTreeItem {
         val b = SiteswapTreeItem(SiteswapTreeItem.TYPE_GROUPED_PATTERN)
 
-        // Grammar: '(' pattern '^' number ')'
+        // Grammar: '(' pattern ('^' number)? ')'
         val pattern = ctx.pattern().accept(this)
         b.addChild(pattern)
 
-        val numberText = ctx.number().text
-        b.repeats = numberText.toIntOrNull() ?: 1
+        b.repeats = ctx.number()?.text?.toIntOrNull() ?: 1
 
         return b
     }

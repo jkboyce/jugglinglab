@@ -37,6 +37,18 @@ class SiteswapPatternTest {
     }
 
     @Test
+    fun `pattern parsing grouped throws without repetition`() {
+        assertPatternLayout("4B6xB*", jugglers = 1, paths = 5)
+        assertPatternLayout("(4B6xB)*", jugglers = 1, paths = 5)
+    }
+
+    @Test
+    fun `pattern parsing grouped throws without repetition after sync pairs`() {
+        assertPatternLayout("(2,6)(6,2)2x6x*", jugglers = 1, paths = 4)
+        assertPatternLayout("(2,6)(6,2)(2x6x)*", jugglers = 1, paths = 4)
+    }
+
+    @Test
     fun `pattern parsing squeeze pattern`() {
         assertPatternLayout("([42],4x)*", jugglers = 1, paths = 5)
     }
