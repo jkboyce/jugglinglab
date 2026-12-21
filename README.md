@@ -30,6 +30,7 @@ Over that long span of time the project has seen contributions from many people,
 - Anselm Heaton – Orbit-finding code, other design suggestions
 - Lewis Jardine – Apache Ant build file, GPL clarifications
 - Roman Karavia – CheerpJ conversion to run Juggling Lab in the browser
+- Malabarize-se by Lucas Abduch – Portuguese translations
 - Ken Matsuoka – JuggleMaster pattern library, used here with his permission
 - Rupert Millard – Implementation of '*' shortcut for sync notation
 - Linda Mohamed – Switchable juggler avatars, female avatar design
@@ -43,7 +44,7 @@ Over that long span of time the project has seen contributions from many people,
 - Frédéric Roudaut – Design ideas for siteswap notation component, French language translation
 - Daniel Simu – Bug reports, many design suggestions
 - P. R. Vaidyanathan – Hand Siteswap feature input
-- Matt Van Horn – Bug fix parsing multiplex patterns with 0s
+- Matt Van Horn – Bug fixes
 - Xavier Verne – French translation of user interface
 - Johannes Waldmann – Source code documentation
 - Mahit Warhadpande – Hand Siteswap feature design and implementation
